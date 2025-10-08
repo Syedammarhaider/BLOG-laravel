@@ -1,0 +1,3 @@
+- [x] Add deletepost method in AdminController.php to handle post deletion by ID
+- [x] Add DELETE route for /admin/dashboard/allpost/{id} in routes/web.php
+- [x] Update the delete form in resources/views/admin/allpost.blade.php to include action URL and @method('DELETE')
